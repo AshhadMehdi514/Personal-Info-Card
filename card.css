@@ -1,0 +1,36 @@
+body{
+    margin: 20px;
+    font-family: serif, Verdana, Geneva, Tahoma, sans-serif Geneva, Tahoma, sans-serif;
+}
+
+.ashhad-1{
+    width: 150px;
+    height: 150px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.container{
+    border-bottom: darkgray 8px solid;
+    border-bottom-left-radius: 5%;
+    border-bottom-right-radius: 5%;
+    border-top: darkgrey 12px solid;
+    border-left: lightgray 8px solid;
+    border-right: lightgray 8px solid;
+    padding: 20px;
+    display: flex;
+    background-size: cover;
+    justify-content:space-around;
+    width: 500px;
+    margin: 0px auto;
+    text-align: center;
+    background-color: wheat;
+}
+
+.border-1{
+    padding: 0px;
+    border: darkgray 1px dotted;
+    background-color:rgb(255, 237, 214);
+}
+
+
